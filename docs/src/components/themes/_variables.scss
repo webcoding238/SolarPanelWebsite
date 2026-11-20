@@ -1,5 +1,14 @@
+$left-color: #ffbdbd;
+$middle-color: #fff;
+$right-color: #ff5a00;
 $main-font-color: black;
 $opposite-font-color: white;
 $subtitle-font-size: 20px;
-$basic-background-color: white;
+$basic-background-color: radial-gradient(
+    at -30% 10%,
+    $left-color 20%,
+    $middle-color 48%,
+    $right-color 95%
+);
 $opposite-background-color: black;
+$tool-tip-background: linear-gradient(to bottom right, #b4b48e 55%, #ff295b 60%, #6a11cb 67%);

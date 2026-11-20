@@ -31,12 +31,12 @@
     margin-top: 2em;
     padding-top: 1em;
     padding-bottom: 1em;
-    background-color: variables.$basic-background-color;
+    background: variables.$basic-background-color;
     color: variables.$main-font-color;
     border-radius: 100%;
 }
 .grid-item1-homepage {
-    background-color: variables.$basic-background-color;
+    background: variables.$basic-background-color;
     color: variables.$main-font-color;
     padding: 5px;
     grid-column-start: 1;
@@ -72,7 +72,7 @@
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: center;
-    background-color: variables.$basic-background-color;
+    background: variables.$basic-background-color;
     color: variables.$main-font-color;
     width: 70%;
 }

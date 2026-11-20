@@ -12,10 +12,9 @@
 
 @mixin theme-contrast-background($mode) {
   @if $mode == "light" {
-    background-color: variables.$basic-background-color;
-    transition: background-color 0.6s ease;
+    background: variables.$basic-background-color;
   } @else {
-    background-color: variables.$opposite-background-color;
+    background: variables.$opposite-background-color;
     transition: background-color 0.6s ease;
   }
 }
@@ -113,4 +112,8 @@
   padding: 3em 1em 1em 1em;
   box-shadow: 12px 21px black;
   position: fixed;
+}
+
+.main-background-color {
+  background: variables.$basic-background-color;
 }

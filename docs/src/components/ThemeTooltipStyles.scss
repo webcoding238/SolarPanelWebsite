@@ -18,9 +18,10 @@
   height: 60px;
   width: 180px;
   padding: 20px 10px 10px 10px;
-  background-color: variables.$basic-background-color;
+  color: variables.$main-font-color;
+  background: variables.$tool-tip-background;
   text-align: center;
-  border: 3px solid black;
+  border: 3px solid variables.$main-font-color;
   -webkit-border-radius: 30px;
   -moz-border-radius: 30px;
   border-radius: 30px;
@@ -34,7 +35,7 @@
   right: -50px;
   top: 20px;
   border: 25px solid;
-  border-color: black transparent transparent black;
+  border-color: variables.$main-font-color transparent transparent variables.$main-font-color;
 }
 .tooltip-bubble-desktop:after {
   content: ' ';
@@ -45,7 +46,7 @@
   right: -28px;
   top: 30px;
   border: 15px solid;
-  border-color: #fff transparent transparent #fff;
+  border-color: #6a11cb transparent transparent #6a11cb;
 }
 .tooltip-bubble-mobile {
   position: relative;
@@ -55,9 +56,10 @@
   height: 60px;
   width: 180px;
   padding: 20px 10px 10px 10px;
-  background-color: variables.$basic-background-color;
+  color: variables.$main-font-color;
+  background: variables.$tool-tip-background;
   text-align: center;
-  border: 3px solid black;
+  border: 3px solid variables.$main-font-color;
   -webkit-border-radius: 30px;
   -moz-border-radius: 30px;
   border-radius: 30px;
@@ -71,7 +73,7 @@
   left: -50px;
   top: 20px;
   border: 25px solid;
-  border-color: black black transparent transparent;
+  border-color: variables.$main-font-color variables.$main-font-color transparent transparent;
 }
 .tooltip-bubble-mobile:after {
   content: ' ';
@@ -82,5 +84,5 @@
   left: -30px;
   top: 26px;
   border: 15px solid;
-  border-color: #fff #fff transparent transparent;
+  border-color: #b4b48e #b4b48e transparent transparent;
 }

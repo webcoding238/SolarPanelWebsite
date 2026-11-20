@@ -77,7 +77,7 @@ const Navigation: React.FC = () => {
               <div className={"title-theme-icon"}>
                 {isDarkTheme ? (
                 !displayThemePopup && <img
-                  className={"cursor-pointer"}
+                  className={"cursor-pointer main-background-color"}
                   onClick={toggleTheme}
                   src={LayoutLightThumbnail}
                   alt="Outline of light colored website layout shapes thumbnail" width='60' height='60'
@@ -103,7 +103,7 @@ const Navigation: React.FC = () => {
             </div>
             <div className={"nav-flex"}>
               <div onClick={() => setCurrentWebpage('Homepage')} className={"container-item-and-alignment"}>
-                <img className={"container-item-flex cursor-pointer"} src={ProfileImage} alt="Cartoon outline of male suit shoulders" width='100' height='60'/>
+                <img className={"container-item-flex cursor-pointer main-background-color"} src={ProfileImage} alt="Cartoon outline of male suit shoulders" width='100' height='60'/>
               </div>
               {navigation.map(webpage => (
                 <div key={webpage.keyC} className={"cursor-pointer container-item-and-alignment"}>
@@ -123,7 +123,7 @@ const Navigation: React.FC = () => {
               <div className={"title-theme-icon-mobile"}>
                 {isDarkTheme ? (
                 !displayThemePopup && <img
-                  className={"cursor-pointer"}
+                  className={"cursor-pointer main-background-color"}
                   onClick={toggleTheme}
                   src={LayoutLightThumbnail}
                   alt="Outline of light colored website layout shapes thumbnail" width='60' height='60'
@@ -152,7 +152,7 @@ const Navigation: React.FC = () => {
               <nav>
                 <div className={"container-navigation"}>
                   <div onClick={() => setCurrentWebpage('Homepage')} className={"container-item-and-alignment"}>
-                    <img className={"container-item-flex cursor-pointer"} src={ProfileImage} alt="Cartoon outline of male suit shoulders" width='100' height='60'/>
+                    <img className={"container-item-flex cursor-pointer main-background-color"} src={ProfileImage} alt="Cartoon outline of male suit shoulders" width='100' height='60'/>
                   </div>
                   {navigation.map(webpage => (
                     <div key={webpage.keyC} className={"cursor-pointer container-item-and-alignment"}>
