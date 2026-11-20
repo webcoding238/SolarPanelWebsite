@@ -2,8 +2,13 @@
 
 .theme-popup {
     height: 400px;
-    width: 33%;
+    width: clamp(210px, 33%, 450px);
     z-index: 1010;
-    right: 33%;
+    left: 50%;
+    transform: translateX(-50%);
     top: 5%;
+}
+
+.theme-image {
+    width: clamp(175px, 100%, 360px);
 }
