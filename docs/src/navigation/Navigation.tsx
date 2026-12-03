@@ -31,7 +31,7 @@ const NavigationButton: React.FC<navigationType> = (webpage) => {
       onClick={() => setCurrentWebpage(webpage)}
       className={webpage.type === 'mobile' ? 
         (
-          "menuItem cursorPointer"
+          "menu-item cursorPointer"
         ) : (
           "menuSpacingFlex navFlexTitlesFlex cursorPointer"
         )}
@@ -147,7 +147,7 @@ const Navigation: React.FC = () => {
                 ))}
               </div>
             </div>
-            <div className={"header scroll-overflow"}>
+            <div className={"header-mobile scroll-overflow"}>
               <nav>
                 <div className={"container-navigation"}>
                   <div onClick={() => setCurrentWebpage('Homepage')} className={"container-item-and-alignment"}>
