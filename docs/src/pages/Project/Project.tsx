@@ -2,7 +2,7 @@ import ProjectCard from '../../components/ProjectCard'
 import { HeadingTag } from '../../components/SharedTags.tsx'
 import './ProjectStyles.scss'
 import { projectsHeader, projectsSummary } from './ProjectData.ts'
-import { cardOne } from './CardData'
+import { cardOne } from './CardData.ts'
 
 const Project: React.FC = ({
   isAnimationActive = true,
