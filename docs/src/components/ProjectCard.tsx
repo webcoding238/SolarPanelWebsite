@@ -30,7 +30,7 @@ import {
     dataScatter,
     dataRadar,
     dataResponsive
-} from '../pages/Project/CardData.ts'
+} from '../pages/Project/CardData'
 import './ProjectCardStyles.scss'
 import '../components/themes/SharedStyles.scss'
 

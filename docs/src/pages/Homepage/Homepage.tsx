@@ -1,16 +1,15 @@
 import { useState, useEffect } from 'react'
 import { useSelector } from 'react-redux'
-//import SolarImage from '../../assets/SolarImage.png'
 import Worldwide from '../../assets/Worldwide.svg'
 import { getStatus, getError } from './usersSlice'
-import RechartBarChart from './Rechart.tsx'
+import RechartBarChart from './Rechart'
 import './HompageStyles.scss'
-import { HeadingTag, TitleTag } from '../../components/SharedTags.tsx'
+import { HeadingTag, TitleTag } from '../../components/SharedTags'
 import {
   Paragraph1,
   Paragraph2,
   Paragraph3
-} from './HomepageData.ts'
+} from './HomepageData'
 
 const Homepage: React.FC = () => {
   const [mediaMobile, setMediaMobile] = useState<number>(1200);
