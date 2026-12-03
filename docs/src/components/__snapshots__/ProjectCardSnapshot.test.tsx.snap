@@ -6,10 +6,10 @@ exports[`ProjectCardSnapshot 1`] = `
   "baseElement": <body>
     <div>
       <div
-        class="projectCardWrapper"
+        class="project-card-wrapper"
       >
         <div
-          class="cardTitleIcon"
+          class="card-title-icon"
         >
           <img
             alt="Cartoon outline of schedule calendar"
@@ -19,14 +19,14 @@ exports[`ProjectCardSnapshot 1`] = `
           />
         </div>
         <div
-          class="cardTitle"
+          class="card-title"
         >
           <h2>
             Estimates
           </h2>
         </div>
         <div
-          class="cardSummary overflowWrapAnywhere"
+          class="card-summary overflow-wrap-anywhere"
         >
           <p>
             Project G began in the western region in Aug. 2021. Studies were conducted
@@ -36,10 +36,10 @@ exports[`ProjectCardSnapshot 1`] = `
           </p>
         </div>
         <div
-          class="cardData"
+          class="card-data"
         >
           <div
-            class="recharts-wrapper chartStyles"
+            class="recharts-wrapper chart-styles"
             style="position: relative; cursor: default;"
           />
         </div>
@@ -48,10 +48,10 @@ exports[`ProjectCardSnapshot 1`] = `
   </body>,
   "container": <div>
     <div
-      class="projectCardWrapper"
+      class="project-card-wrapper"
     >
       <div
-        class="cardTitleIcon"
+        class="card-title-icon"
       >
         <img
           alt="Cartoon outline of schedule calendar"
@@ -61,14 +61,14 @@ exports[`ProjectCardSnapshot 1`] = `
         />
       </div>
       <div
-        class="cardTitle"
+        class="card-title"
       >
         <h2>
           Estimates
         </h2>
       </div>
       <div
-        class="cardSummary overflowWrapAnywhere"
+        class="card-summary overflow-wrap-anywhere"
       >
         <p>
           Project G began in the western region in Aug. 2021. Studies were conducted
@@ -78,10 +78,10 @@ exports[`ProjectCardSnapshot 1`] = `
         </p>
       </div>
       <div
-        class="cardData"
+        class="card-data"
       >
         <div
-          class="recharts-wrapper chartStyles"
+          class="recharts-wrapper chart-styles"
           style="position: relative; cursor: default;"
         />
       </div>

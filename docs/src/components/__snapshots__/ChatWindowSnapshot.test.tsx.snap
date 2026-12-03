@@ -6,20 +6,20 @@ exports[`ChatWindowSnapshot 1`] = `
   "baseElement": <body>
     <div>
       <div
-        class="popupWindow chatPopup"
+        class="popup-window chat-popup"
         popover="manual"
       >
         <h2>
           Get in touch!
         </h2>
         <button
-          class="utilityButton"
+          class="utility-button"
         >
           Send an email
         </button>
       </div>
       <div
-        class="buttonWrapper cursorPointer"
+        class="button-wrapper cursor-pointer"
       >
         <img
           alt="Contact Us Window Pop-up Button Gif of Typewriter Cartoon"
@@ -32,20 +32,20 @@ exports[`ChatWindowSnapshot 1`] = `
   </body>,
   "container": <div>
     <div
-      class="popupWindow chatPopup"
+      class="popup-window chat-popup"
       popover="manual"
     >
       <h2>
         Get in touch!
       </h2>
       <button
-        class="utilityButton"
+        class="utility-button"
       >
         Send an email
       </button>
     </div>
     <div
-      class="buttonWrapper cursorPointer"
+      class="button-wrapper cursor-pointer"
     >
       <img
         alt="Contact Us Window Pop-up Button Gif of Typewriter Cartoon"

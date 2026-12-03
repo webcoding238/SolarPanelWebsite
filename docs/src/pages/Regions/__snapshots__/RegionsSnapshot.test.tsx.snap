@@ -9,12 +9,12 @@ exports[`RegionsSnapshot 1`] = `
         class="theme-background "
       >
         <div
-          class="barTitle "
+          class="bar-title "
         >
           U.S.A. Debt-Driven Solar Industry versus Profit Driven Solar Industry
         </div>
         <div
-          class="regionFlex"
+          class="region-flex"
         >
           <label>
             Choose Region - 
@@ -42,7 +42,7 @@ exports[`RegionsSnapshot 1`] = `
           </button>
         </div>
         <div
-          class="homeGraph"
+          class="home-graph"
         >
           <div
             class="recharts-wrapper"
@@ -58,12 +58,12 @@ exports[`RegionsSnapshot 1`] = `
       class="theme-background "
     >
       <div
-        class="barTitle "
+        class="bar-title "
       >
         U.S.A. Debt-Driven Solar Industry versus Profit Driven Solar Industry
       </div>
       <div
-        class="regionFlex"
+        class="region-flex"
       >
         <label>
           Choose Region - 
@@ -91,7 +91,7 @@ exports[`RegionsSnapshot 1`] = `
         </button>
       </div>
       <div
-        class="homeGraph"
+        class="home-graph"
       >
         <div
           class="recharts-wrapper"
