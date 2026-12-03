@@ -42,7 +42,7 @@
   width: 50px;
   height: 50px;
   color: variables.$main-font-color;
-  background-color: variables.$basic-background-color;
+  background: variables.$basic-background-color;
 }
 .center-icon {
   margin: -0.25em 0 0 -0.25em;
@@ -60,7 +60,7 @@
   font-size: 24px;
   width: 38%;
   color: variables.$main-font-color;
-  background-color: variables.$basic-background-color;
+  background: variables.$basic-background-color;
 }
 .home-graph {
   margin: auto;
@@ -71,7 +71,7 @@
   flex-wrap: nowrap;
   justify-content: center;
   width: 70%;
-  background-color: variables.$basic-background-color;
+  background: variables.$basic-background-color;
 }
 .distances {
   margin: 2em 0 0 1.5em;
@@ -91,7 +91,7 @@
   border: 2px solid black;
   border-radius: 10%;
   color: variables.$main-font-color;
-  background-color: variables.$basic-background-color;
+  background: variables.$basic-background-color;
   margin-bottom: 2em;
   text-align: center;
   width: 8em;

@@ -14,17 +14,17 @@ exports[`HomepageSnapshot 1`] = `
           Solar Power - Industrial Insights
         </div>
         <div
-          class="mobileWidth"
+          class="mobile-width"
         >
           <img
             alt="Cartoon outline of the Earth"
-            class="mobileIcon"
+            class="mobile-icon"
             height="60"
             src="/src/assets/Worldwide.svg"
             width="100"
           />
           <div
-            class="mobileSummary"
+            class="mobile-summary"
           >
             The energy supply of society has evolved into a combination of
           what was most easily obtainable with also what sources were
@@ -50,12 +50,12 @@ than most believe it is.
           </div>
         </div>
         <div
-          class="barTitle "
+          class="bar-title "
         >
           Ratio of Energy Sector Per Source - Global
         </div>
         <div
-          class="homeGraph"
+          class="home-graph"
         >
           <div
             class="recharts-wrapper"
@@ -76,17 +76,17 @@ than most believe it is.
         Solar Power - Industrial Insights
       </div>
       <div
-        class="mobileWidth"
+        class="mobile-width"
       >
         <img
           alt="Cartoon outline of the Earth"
-          class="mobileIcon"
+          class="mobile-icon"
           height="60"
           src="/src/assets/Worldwide.svg"
           width="100"
         />
         <div
-          class="mobileSummary"
+          class="mobile-summary"
         >
           The energy supply of society has evolved into a combination of
           what was most easily obtainable with also what sources were
@@ -112,12 +112,12 @@ than most believe it is.
         </div>
       </div>
       <div
-        class="barTitle "
+        class="bar-title "
       >
         Ratio of Energy Sector Per Source - Global
       </div>
       <div
-        class="homeGraph"
+        class="home-graph"
       >
         <div
           class="recharts-wrapper"

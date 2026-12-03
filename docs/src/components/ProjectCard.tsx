@@ -99,6 +99,7 @@ const ProjectCard: React.FC<ProjectCardType> = ({
                         data={data}
                         >
                         <Line type="monotone" dataKey="pv" stroke="#8884d8" strokeWidth={2} />
+                        <Tooltip defaultIndex={defaultIndex} />
                     </LineChart>
                 )}
                 {chartType === 'scatter' && (
@@ -135,9 +136,10 @@ const ProjectCard: React.FC<ProjectCardType> = ({
                         <Radar name="Mike" dataKey="A" stroke="#8884d8" fill="#8884d8" fillOpacity={0.6} />
                         <Radar name="Lily" dataKey="B" stroke="#82ca9d" fill="#82ca9d" fillOpacity={0.6} />
                         <Legend />
+                        <Tooltip defaultIndex={defaultIndex} />
                     </RadarChart>
                 )}
-                {chartType === 'composed-chart' && (
+                {chartType === 'composedChart' && (
                     <ResponsiveContainer>
                         <ComposedChart
                         width={500}

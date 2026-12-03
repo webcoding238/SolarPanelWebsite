@@ -14,7 +14,7 @@ exports[`ProjectSnapshot 1`] = `
           Solar Industry Projects - Highlighted Insights
         </div>
         <div
-          class="projectsSummary"
+          class="projects-summary"
         >
           Key projects in the solar industry are aimed at improving 
         efficiency and speed to market. There are also statistical
@@ -29,10 +29,10 @@ exports[`ProjectSnapshot 1`] = `
           class="projects"
         >
           <div
-            class="projectCardWrapper"
+            class="project-card-wrapper"
           >
             <div
-              class="cardTitleIcon"
+              class="card-title-icon"
             >
               <img
                 alt="Cartoon outline of schedule calendar"
@@ -42,14 +42,14 @@ exports[`ProjectSnapshot 1`] = `
               />
             </div>
             <div
-              class="cardTitle"
+              class="card-title"
             >
               <h2>
                 Estimates
               </h2>
             </div>
             <div
-              class="cardSummary overflowWrapAnywhere"
+              class="card-summary overflow-wrap-anywhere"
             >
               <p>
                 Project G began in the western region in Aug. 2021. Studies were conducted
@@ -59,19 +59,19 @@ exports[`ProjectSnapshot 1`] = `
               </p>
             </div>
             <div
-              class="cardData"
+              class="card-data"
             >
               <div
-                class="recharts-wrapper chartStyles"
+                class="recharts-wrapper chart-styles"
                 style="position: relative; cursor: default;"
               />
             </div>
           </div>
           <div
-            class="projectCardWrapper"
+            class="project-card-wrapper"
           >
             <div
-              class="cardTitleIcon"
+              class="card-title-icon"
             >
               <img
                 alt="Cartoon outline of schedule calendar"
@@ -81,14 +81,14 @@ exports[`ProjectSnapshot 1`] = `
               />
             </div>
             <div
-              class="cardTitle"
+              class="card-title"
             >
               <h2>
                 Marketshare
               </h2>
             </div>
             <div
-              class="cardSummary overflowWrapAnywhere"
+              class="card-summary overflow-wrap-anywhere"
             >
               <p>
                 Project G began in the western region in Aug. 2021. Studies were conducted
@@ -98,19 +98,19 @@ exports[`ProjectSnapshot 1`] = `
               </p>
             </div>
             <div
-              class="cardData"
+              class="card-data"
             >
               <div
-                class="recharts-wrapper chartStyles"
+                class="recharts-wrapper chart-styles"
                 style="position: relative; cursor: default;"
               />
             </div>
           </div>
           <div
-            class="projectCardWrapper"
+            class="project-card-wrapper"
           >
             <div
-              class="cardTitleIcon"
+              class="card-title-icon"
             >
               <img
                 alt="Cartoon outline of schedule calendar"
@@ -120,14 +120,14 @@ exports[`ProjectSnapshot 1`] = `
               />
             </div>
             <div
-              class="cardTitle"
+              class="card-title"
             >
               <h2>
                 Panel Ratios
               </h2>
             </div>
             <div
-              class="cardSummary overflowWrapAnywhere"
+              class="card-summary overflow-wrap-anywhere"
             >
               <p>
                 Project G began in the western region in Aug. 2021. Studies were conducted
@@ -137,19 +137,19 @@ exports[`ProjectSnapshot 1`] = `
               </p>
             </div>
             <div
-              class="cardData"
+              class="card-data"
             >
               <div
-                class="recharts-wrapper chartStyles"
+                class="recharts-wrapper chart-styles"
                 style="position: relative; cursor: default;"
               />
             </div>
           </div>
           <div
-            class="projectCardWrapper"
+            class="project-card-wrapper"
           >
             <div
-              class="cardTitleIcon"
+              class="card-title-icon"
             >
               <img
                 alt="Cartoon outline of schedule calendar"
@@ -159,14 +159,14 @@ exports[`ProjectSnapshot 1`] = `
               />
             </div>
             <div
-              class="cardTitle"
+              class="card-title"
             >
               <h2>
                 Expansion
               </h2>
             </div>
             <div
-              class="cardSummary overflowWrapAnywhere"
+              class="card-summary overflow-wrap-anywhere"
             >
               <p>
                 Project G began in the western region in Aug. 2021. Studies were conducted
@@ -176,19 +176,19 @@ exports[`ProjectSnapshot 1`] = `
               </p>
             </div>
             <div
-              class="cardData"
+              class="card-data"
             >
               <div
-                class="recharts-wrapper chartStyles"
+                class="recharts-wrapper chart-styles"
                 style="position: relative; cursor: default;"
               />
             </div>
           </div>
           <div
-            class="projectCardWrapper"
+            class="project-card-wrapper"
           >
             <div
-              class="cardTitleIcon"
+              class="card-title-icon"
             >
               <img
                 alt="Cartoon outline of schedule calendar"
@@ -198,14 +198,14 @@ exports[`ProjectSnapshot 1`] = `
               />
             </div>
             <div
-              class="cardTitle"
+              class="card-title"
             >
               <h2>
                 Solar Costs
               </h2>
             </div>
             <div
-              class="cardSummary overflowWrapAnywhere"
+              class="card-summary overflow-wrap-anywhere"
             >
               <p>
                 Project G began in the western region in Aug. 2021. Studies were conducted
@@ -215,7 +215,7 @@ exports[`ProjectSnapshot 1`] = `
               </p>
             </div>
             <div
-              class="cardData"
+              class="card-data"
             >
               <div
                 class="mock-recharts-container"
@@ -1330,7 +1330,7 @@ exports[`ProjectSnapshot 1`] = `
         Solar Industry Projects - Highlighted Insights
       </div>
       <div
-        class="projectsSummary"
+        class="projects-summary"
       >
         Key projects in the solar industry are aimed at improving 
         efficiency and speed to market. There are also statistical
@@ -1345,10 +1345,10 @@ exports[`ProjectSnapshot 1`] = `
         class="projects"
       >
         <div
-          class="projectCardWrapper"
+          class="project-card-wrapper"
         >
           <div
-            class="cardTitleIcon"
+            class="card-title-icon"
           >
             <img
               alt="Cartoon outline of schedule calendar"
@@ -1358,14 +1358,14 @@ exports[`ProjectSnapshot 1`] = `
             />
           </div>
           <div
-            class="cardTitle"
+            class="card-title"
           >
             <h2>
               Estimates
             </h2>
           </div>
           <div
-            class="cardSummary overflowWrapAnywhere"
+            class="card-summary overflow-wrap-anywhere"
           >
             <p>
               Project G began in the western region in Aug. 2021. Studies were conducted
@@ -1375,19 +1375,19 @@ exports[`ProjectSnapshot 1`] = `
             </p>
           </div>
           <div
-            class="cardData"
+            class="card-data"
           >
             <div
-              class="recharts-wrapper chartStyles"
+              class="recharts-wrapper chart-styles"
               style="position: relative; cursor: default;"
             />
           </div>
         </div>
         <div
-          class="projectCardWrapper"
+          class="project-card-wrapper"
         >
           <div
-            class="cardTitleIcon"
+            class="card-title-icon"
           >
             <img
               alt="Cartoon outline of schedule calendar"
@@ -1397,14 +1397,14 @@ exports[`ProjectSnapshot 1`] = `
             />
           </div>
           <div
-            class="cardTitle"
+            class="card-title"
           >
             <h2>
               Marketshare
             </h2>
           </div>
           <div
-            class="cardSummary overflowWrapAnywhere"
+            class="card-summary overflow-wrap-anywhere"
           >
             <p>
               Project G began in the western region in Aug. 2021. Studies were conducted
@@ -1414,19 +1414,19 @@ exports[`ProjectSnapshot 1`] = `
             </p>
           </div>
           <div
-            class="cardData"
+            class="card-data"
           >
             <div
-              class="recharts-wrapper chartStyles"
+              class="recharts-wrapper chart-styles"
               style="position: relative; cursor: default;"
             />
           </div>
         </div>
         <div
-          class="projectCardWrapper"
+          class="project-card-wrapper"
         >
           <div
-            class="cardTitleIcon"
+            class="card-title-icon"
           >
             <img
               alt="Cartoon outline of schedule calendar"
@@ -1436,14 +1436,14 @@ exports[`ProjectSnapshot 1`] = `
             />
           </div>
           <div
-            class="cardTitle"
+            class="card-title"
           >
             <h2>
               Panel Ratios
             </h2>
           </div>
           <div
-            class="cardSummary overflowWrapAnywhere"
+            class="card-summary overflow-wrap-anywhere"
           >
             <p>
               Project G began in the western region in Aug. 2021. Studies were conducted
@@ -1453,19 +1453,19 @@ exports[`ProjectSnapshot 1`] = `
             </p>
           </div>
           <div
-            class="cardData"
+            class="card-data"
           >
             <div
-              class="recharts-wrapper chartStyles"
+              class="recharts-wrapper chart-styles"
               style="position: relative; cursor: default;"
             />
           </div>
         </div>
         <div
-          class="projectCardWrapper"
+          class="project-card-wrapper"
         >
           <div
-            class="cardTitleIcon"
+            class="card-title-icon"
           >
             <img
               alt="Cartoon outline of schedule calendar"
@@ -1475,14 +1475,14 @@ exports[`ProjectSnapshot 1`] = `
             />
           </div>
           <div
-            class="cardTitle"
+            class="card-title"
           >
             <h2>
               Expansion
             </h2>
           </div>
           <div
-            class="cardSummary overflowWrapAnywhere"
+            class="card-summary overflow-wrap-anywhere"
           >
             <p>
               Project G began in the western region in Aug. 2021. Studies were conducted
@@ -1492,19 +1492,19 @@ exports[`ProjectSnapshot 1`] = `
             </p>
           </div>
           <div
-            class="cardData"
+            class="card-data"
           >
             <div
-              class="recharts-wrapper chartStyles"
+              class="recharts-wrapper chart-styles"
               style="position: relative; cursor: default;"
             />
           </div>
         </div>
         <div
-          class="projectCardWrapper"
+          class="project-card-wrapper"
         >
           <div
-            class="cardTitleIcon"
+            class="card-title-icon"
           >
             <img
               alt="Cartoon outline of schedule calendar"
@@ -1514,14 +1514,14 @@ exports[`ProjectSnapshot 1`] = `
             />
           </div>
           <div
-            class="cardTitle"
+            class="card-title"
           >
             <h2>
               Solar Costs
             </h2>
           </div>
           <div
-            class="cardSummary overflowWrapAnywhere"
+            class="card-summary overflow-wrap-anywhere"
           >
             <p>
               Project G began in the western region in Aug. 2021. Studies were conducted
@@ -1531,7 +1531,7 @@ exports[`ProjectSnapshot 1`] = `
             </p>
           </div>
           <div
-            class="cardData"
+            class="card-data"
           >
             <div
               class="mock-recharts-container"

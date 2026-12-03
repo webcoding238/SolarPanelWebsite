@@ -2,6 +2,12 @@
 
 .header {
   border: 2px solid black;
+  width: 100vw;
+  height: auto;
+  color: variables.$opposite-font-color;
+}
+.header-mobile {
+  border: 2px solid black;
   background-image: url('../assets/HeaderBackground.png');
   background-repeat: no-repeat;
   background-size: cover;
@@ -31,16 +37,16 @@
   background-color: variables.$basic-background-color;
 }
 .title-text-mobile {
-  padding-left: 1em;
   min-width: 0;
   font-size: clamp(1.5rem, 5vw, 3rem);
-  grid-column-start: 2;
+  grid-column-start: 1;
   grid-column-end: 2;
   grid-row-start: 1;
   grid-row-end: 1;
 }
 .title-theme-icon-mobile {
   margin: 10px;
+  padding-bottom: 10px;
   grid-column-start: 1;
   grid-column-end: 1;
   grid-row-start: 1;
@@ -65,7 +71,7 @@
 .container-navigation {
   text-align: center;
   display: flex;
-  height: 10em;
+  height: auto;
   width: 100%;
 }
 .container-item-flex {
@@ -78,21 +84,27 @@
   flex-grow: 1;
 }
 .menu-item {
-  color: variables.$opposite-font-color;
+  margin: -1em 0 -1em 0;
+  padding-top: 1em;
+  color: variables.$main-font-color;
+  background-color: variables.$basic-background-menu-background;
   font-size: variables.$subtitle-font-size;
+  border-radius: 50%;
+  height: 4.5em;
+  width: 6em;
+  text-align: center;
 }
 .nav-flex {
   padding-top: 0.5em;
   width: 100%;
+  background-image: url('../assets/HeaderBackground.png');
+  background-repeat: no-repeat;
+  background-size: cover;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: space-evenly;
 }
-.nav-flex-titles-flex {
-  color: variables.$main-font-color;
-  position: relative;
-}
 .menu-spacing-flex {
-  padding-top: 2em;
+  padding-top: 1.5em;
 }

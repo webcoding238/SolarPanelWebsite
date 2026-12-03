@@ -31,9 +31,9 @@ const NavigationButton: React.FC<navigationType> = (webpage) => {
       onClick={() => setCurrentWebpage(webpage)}
       className={webpage.type === 'mobile' ? 
         (
-          "menuItem cursorPointer"
+          "menu-item"
         ) : (
-          "menuSpacingFlex navFlexTitlesFlex cursorPointer"
+          "menu-item menu-spacing-flex overflow-wrap-anywhere"
         )}
     >{webpage.title}</div>
   )
@@ -77,7 +77,7 @@ const Navigation: React.FC = () => {
               <div className={"title-theme-icon"}>
                 {isDarkTheme ? (
                 !displayThemePopup && <img
-                  className={"cursor-pointer"}
+                  className={"cursor-pointer main-background-color"}
                   onClick={toggleTheme}
                   src={LayoutLightThumbnail}
                   alt="Outline of light colored website layout shapes thumbnail" width='60' height='60'
@@ -90,20 +90,20 @@ const Navigation: React.FC = () => {
                     alt="Outline of light colored website layout shapes thumbnail" width='60' height='60'
                     />)}
               </div>
-            </div>
-            <div className={`theme-background ${isDarkTheme ? 'is-dark' : ''}`}>
-              {subTitles.map(subtitle => (
-                <div key={subtitle.keyC} className={"cursor-pointer"}>
-                  <SubTitlesTag
-                    keyC={subtitle.keyC}
-                    title={subtitle.title}
-                    />
-                </div>
-              ))}
+              <div>
+                {subTitles.map(subtitle => (
+                  <div key={subtitle.keyC} className={"cursor-pointer"}>
+                    <SubTitlesTag
+                      keyC={subtitle.keyC}
+                      title={subtitle.title}
+                      />
+                  </div>
+                ))}
+              </div>
             </div>
             <div className={"nav-flex"}>
               <div onClick={() => setCurrentWebpage('Homepage')} className={"container-item-and-alignment"}>
-                <img className={"container-item-flex cursor-pointer"} src={ProfileImage} alt="Cartoon outline of male suit shoulders" width='100' height='60'/>
+                <img className={"container-item-flex cursor-pointer main-background-color"} src={ProfileImage} alt="Cartoon outline of male suit shoulders" width='100' height='60'/>
               </div>
               {navigation.map(webpage => (
                 <div key={webpage.keyC} className={"cursor-pointer container-item-and-alignment"}>
@@ -119,11 +119,11 @@ const Navigation: React.FC = () => {
           </div>
         ) : (
           <>
-            <div className={`title-grid-mobile theme-background theme-font-color ${isDarkTheme ? 'is-dark' : ''}`}>
+            <div className={`title-grid-mobile overflow-wrap-anywhere theme-background title-text-mobile theme-font-color ${isDarkTheme ? 'is-dark' : ''}`}>
               <div className={"title-theme-icon-mobile"}>
                 {isDarkTheme ? (
                 !displayThemePopup && <img
-                  className={"cursor-pointer"}
+                  className={"cursor-pointer main-background-color"}
                   onClick={toggleTheme}
                   src={LayoutLightThumbnail}
                   alt="Outline of light colored website layout shapes thumbnail" width='60' height='60'
@@ -135,24 +135,23 @@ const Navigation: React.FC = () => {
                     src={LayoutDarkThumbnail}
                     alt="Outline of light colored website layout shapes thumbnail" width='60' height='60'
                     />)}
+              {Title}</div>
+              <div>
+                {subTitles.map(subtitle => (
+                  <div key={subtitle.keyC}>
+                    <SubTitlesTag
+                      keyC={subtitle.keyC}
+                      title={subtitle.title}
+                      />
+                  </div>
+                ))}
               </div>
-              <div className={"overflow-wrap-anywhere title-text-mobile"}>{Title}</div>
             </div>
-            <div className={`theme-background ${isDarkTheme ? 'is-dark' : ''}`}>
-              {subTitles.map(subtitle => (
-                <div key={subtitle.keyC}>
-                  <SubTitlesTag
-                    keyC={subtitle.keyC}
-                    title={subtitle.title}
-                    />
-                </div>
-              ))}
-            </div>
-            <div className={"header scroll-overflow"}>
+            <div className={"header-mobile scroll-overflow"}>
               <nav>
                 <div className={"container-navigation"}>
                   <div onClick={() => setCurrentWebpage('Homepage')} className={"container-item-and-alignment"}>
-                    <img className={"container-item-flex cursor-pointer"} src={ProfileImage} alt="Cartoon outline of male suit shoulders" width='100' height='60'/>
+                    <img className={"container-item-flex cursor-pointer main-background-color"} src={ProfileImage} alt="Cartoon outline of male suit shoulders" width='100' height='60'/>
                   </div>
                   {navigation.map(webpage => (
                     <div key={webpage.keyC} className={"cursor-pointer container-item-and-alignment"}>

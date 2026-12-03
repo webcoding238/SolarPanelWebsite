@@ -9,17 +9,17 @@ exports[`TrackingSnapshot 1`] = `
         <main>
           <img
             alt="Photograph of a sloped rooftop with solar panels"
-            class="backgroundImage backgroundPlacementMobile"
+            class="background-image background-placement-mobile"
             src="/src/assets/SolarImage.png"
           />
           <div
-            class="titleGridTracking"
+            class="title-grid-tracking"
           >
             <div
-              class="titleIconMobile"
+              class="title-icon-mobile"
             >
               <div
-                class="centerIcon"
+                class="center-icon"
               >
                 <img
                   alt="Cartoon outline of schedule calendar"
@@ -29,17 +29,17 @@ exports[`TrackingSnapshot 1`] = `
               </div>
             </div>
             <div
-              class="titleTracking"
+              class="title-tracking"
             >
               <div
-                class="barTitle "
+                class="bar-title "
               >
                 Chronology of Solar Panels
               </div>
             </div>
           </div>
           <div
-            class="trackingSummary"
+            class="tracking-summary"
           >
             In 1964 NASA, building upon previous inventions dating back to earlier than 1873, launched a satellite self-sufficient from solar power. In 1983 Prof. Martin Green of UNSW invented technology that is present in more than 90% of solar panels.
             <br />
@@ -48,12 +48,12 @@ exports[`TrackingSnapshot 1`] = `
           Japan's mainstream electronics corporations such as Mitsubishi and their peers manufactured a large portion of the solar panels used in residential early adapter regions such as Los Angeles. This marketshare tapered off around 2019, when manufacturing moved mostly to the USA and China. Now, the top 5 countries using residential solar power are United States of America, Japan, China, Australia and India. The U.S.A. produced more than 50% of their electricity in their grid from solar panels in 2023.
           </div>
           <div
-            class="barTitle "
+            class="bar-title "
           >
             Solar Panels Manufacturing Locations Distances Greater Than 2,000 Miles of Clients
           </div>
           <div
-            class="distances overflowWrapAnywhere"
+            class="distances overflow-wrap-anywhere"
           >
             <button>
               Sort Ascending
@@ -63,7 +63,7 @@ exports[`TrackingSnapshot 1`] = `
             </button>
             <div>
               <div
-                class="barTitle "
+                class="bar-title "
               >
                 Awaiting data for manufacturing distances...
               </div>
@@ -71,12 +71,12 @@ exports[`TrackingSnapshot 1`] = `
             </div>
           </div>
           <div
-            class="barTitle "
+            class="bar-title "
           >
             Residental Solar Panel Periods of Continued Growth
           </div>
           <div
-            class="homeGraph"
+            class="home-graph"
           >
             <div
               class="recharts-wrapper"
@@ -85,17 +85,17 @@ exports[`TrackingSnapshot 1`] = `
             />
           </div>
           <div
-            class="barTitle "
+            class="bar-title "
           >
             Percentage of World Population By Age - Present Day - 
           </div>
           <div
-            class="barTitle "
+            class="bar-title "
           >
             Who Will Consume More Than 65% of Their Electricity From Solar Power
           </div>
           <div
-            class="homeGraph"
+            class="home-graph"
           >
             <div
               class="recharts-wrapper"
@@ -112,17 +112,17 @@ exports[`TrackingSnapshot 1`] = `
       <main>
         <img
           alt="Photograph of a sloped rooftop with solar panels"
-          class="backgroundImage backgroundPlacementMobile"
+          class="background-image background-placement-mobile"
           src="/src/assets/SolarImage.png"
         />
         <div
-          class="titleGridTracking"
+          class="title-grid-tracking"
         >
           <div
-            class="titleIconMobile"
+            class="title-icon-mobile"
           >
             <div
-              class="centerIcon"
+              class="center-icon"
             >
               <img
                 alt="Cartoon outline of schedule calendar"
@@ -132,17 +132,17 @@ exports[`TrackingSnapshot 1`] = `
             </div>
           </div>
           <div
-            class="titleTracking"
+            class="title-tracking"
           >
             <div
-              class="barTitle "
+              class="bar-title "
             >
               Chronology of Solar Panels
             </div>
           </div>
         </div>
         <div
-          class="trackingSummary"
+          class="tracking-summary"
         >
           In 1964 NASA, building upon previous inventions dating back to earlier than 1873, launched a satellite self-sufficient from solar power. In 1983 Prof. Martin Green of UNSW invented technology that is present in more than 90% of solar panels.
           <br />
@@ -151,12 +151,12 @@ exports[`TrackingSnapshot 1`] = `
           Japan's mainstream electronics corporations such as Mitsubishi and their peers manufactured a large portion of the solar panels used in residential early adapter regions such as Los Angeles. This marketshare tapered off around 2019, when manufacturing moved mostly to the USA and China. Now, the top 5 countries using residential solar power are United States of America, Japan, China, Australia and India. The U.S.A. produced more than 50% of their electricity in their grid from solar panels in 2023.
         </div>
         <div
-          class="barTitle "
+          class="bar-title "
         >
           Solar Panels Manufacturing Locations Distances Greater Than 2,000 Miles of Clients
         </div>
         <div
-          class="distances overflowWrapAnywhere"
+          class="distances overflow-wrap-anywhere"
         >
           <button>
             Sort Ascending
@@ -166,7 +166,7 @@ exports[`TrackingSnapshot 1`] = `
           </button>
           <div>
             <div
-              class="barTitle "
+              class="bar-title "
             >
               Awaiting data for manufacturing distances...
             </div>
@@ -174,12 +174,12 @@ exports[`TrackingSnapshot 1`] = `
           </div>
         </div>
         <div
-          class="barTitle "
+          class="bar-title "
         >
           Residental Solar Panel Periods of Continued Growth
         </div>
         <div
-          class="homeGraph"
+          class="home-graph"
         >
           <div
             class="recharts-wrapper"
@@ -188,17 +188,17 @@ exports[`TrackingSnapshot 1`] = `
           />
         </div>
         <div
-          class="barTitle "
+          class="bar-title "
         >
           Percentage of World Population By Age - Present Day - 
         </div>
         <div
-          class="barTitle "
+          class="bar-title "
         >
           Who Will Consume More Than 65% of Their Electricity From Solar Power
         </div>
         <div
-          class="homeGraph"
+          class="home-graph"
         >
           <div
             class="recharts-wrapper"
