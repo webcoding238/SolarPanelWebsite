@@ -90,16 +90,16 @@ const Navigation: React.FC = () => {
                     alt="Outline of light colored website layout shapes thumbnail" width='60' height='60'
                     />)}
               </div>
-            </div>
-            <div className={`theme-background ${isDarkTheme ? 'is-dark' : ''}`}>
-              {subTitles.map(subtitle => (
-                <div key={subtitle.keyC} className={"cursor-pointer"}>
-                  <SubTitlesTag
-                    keyC={subtitle.keyC}
-                    title={subtitle.title}
-                    />
-                </div>
-              ))}
+              <div>
+                {subTitles.map(subtitle => (
+                  <div key={subtitle.keyC} className={"cursor-pointer"}>
+                    <SubTitlesTag
+                      keyC={subtitle.keyC}
+                      title={subtitle.title}
+                      />
+                  </div>
+                ))}
+              </div>
             </div>
             <div className={"nav-flex"}>
               <div onClick={() => setCurrentWebpage('Homepage')} className={"container-item-and-alignment"}>
