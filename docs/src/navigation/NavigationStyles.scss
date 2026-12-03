@@ -84,8 +84,15 @@
   flex-grow: 1;
 }
 .menu-item {
-  color: variables.$opposite-font-color;
+  margin: -1em 0 -1em 0;
+  padding-top: 1em;
+  color: variables.$main-font-color;
+  background-color: variables.$basic-background-menu-background;
   font-size: variables.$subtitle-font-size;
+  border-radius: 50%;
+  height: 4.5em;
+  width: 6em;
+  text-align: center;
 }
 .nav-flex {
   padding-top: 0.5em;
@@ -98,10 +105,6 @@
   flex-wrap: wrap;
   justify-content: space-evenly;
 }
-.nav-flex-titles-flex {
-  color: variables.$main-font-color;
-  position: relative;
-}
 .menu-spacing-flex {
-  padding-top: 2em;
+  padding-top: 1.5em;
 }

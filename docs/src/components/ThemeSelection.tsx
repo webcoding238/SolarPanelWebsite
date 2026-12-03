@@ -32,9 +32,9 @@ const ThemeSelection: React.FC = () => {
             <div className={`theme-popup popup-window ${isDarkTheme ? 'is-dark' : ''}`}>
                 <TitleTag title={'Click to Set Theme to Light or Dark'} />
                 {isDarkTheme ? (
-                    <div onClick={toggleTheme} className={"cursor-pointer"}><img className={"cursorPointer theme-image"} src={LayoutLight} alt="Outline of light colored website layout shapes" height='300'/></div>
+                    <div onClick={toggleTheme} className={"cursor-pointer"}><img className={"theme-image"} src={LayoutLight} alt="Outline of light colored website layout shapes" height='300'/></div>
                 ): (
-                    <div onClick={toggleTheme} className={"cursor-pointer"}><img className={"cursorPointer theme-image"} src={LayoutDark} alt="Outline of dark colored website layout shapes" height='300'/></div>
+                    <div onClick={toggleTheme} className={"cursor-pointer"}><img className={"theme-image"} src={LayoutDark} alt="Outline of dark colored website layout shapes" height='300'/></div>
                 )}
                 <div onClick={togglePopover} className={"utility-button cursor-pointer"}>{ButtonSelection}</div>
             </div>

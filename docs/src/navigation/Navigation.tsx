@@ -31,9 +31,9 @@ const NavigationButton: React.FC<navigationType> = (webpage) => {
       onClick={() => setCurrentWebpage(webpage)}
       className={webpage.type === 'mobile' ? 
         (
-          "menu-item cursorPointer"
+          "menu-item"
         ) : (
-          "menuSpacingFlex navFlexTitlesFlex cursorPointer"
+          "menu-item menu-spacing-flex overflow-wrap-anywhere"
         )}
     >{webpage.title}</div>
   )
