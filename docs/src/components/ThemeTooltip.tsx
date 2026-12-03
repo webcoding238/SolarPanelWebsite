@@ -29,8 +29,6 @@ const ThemeTooltip: React.FC = () => {
         return () => observer.disconnect();
       }, []);
 
-      console.log('deviceSize: ', deviceSize)
-
   return (
     <div ref={ref}>
       <div className={deviceSize > 949 ? "button-wrapper-tooltip-desktop cursor-pointer" : "button-wrapper-tooltip-mobile cursor-pointer"} >
