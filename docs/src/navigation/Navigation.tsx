@@ -119,7 +119,7 @@ const Navigation: React.FC = () => {
           </div>
         ) : (
           <>
-            <div className={`title-grid-mobile theme-background theme-font-color ${isDarkTheme ? 'is-dark' : ''}`}>
+            <div className={`title-grid-mobile overflow-wrap-anywhere theme-background title-text-mobile theme-font-color ${isDarkTheme ? 'is-dark' : ''}`}>
               <div className={"title-theme-icon-mobile"}>
                 {isDarkTheme ? (
                 !displayThemePopup && <img
@@ -135,18 +135,17 @@ const Navigation: React.FC = () => {
                     src={LayoutDarkThumbnail}
                     alt="Outline of light colored website layout shapes thumbnail" width='60' height='60'
                     />)}
+              {Title}</div>
+              <div>
+                {subTitles.map(subtitle => (
+                  <div key={subtitle.keyC}>
+                    <SubTitlesTag
+                      keyC={subtitle.keyC}
+                      title={subtitle.title}
+                      />
+                  </div>
+                ))}
               </div>
-              <div className={"overflow-wrap-anywhere title-text-mobile"}>{Title}</div>
-            </div>
-            <div className={`theme-background ${isDarkTheme ? 'is-dark' : ''}`}>
-              {subTitles.map(subtitle => (
-                <div key={subtitle.keyC}>
-                  <SubTitlesTag
-                    keyC={subtitle.keyC}
-                    title={subtitle.title}
-                    />
-                </div>
-              ))}
             </div>
             <div className={"header scroll-overflow"}>
               <nav>
