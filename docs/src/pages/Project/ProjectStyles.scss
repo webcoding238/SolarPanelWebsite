@@ -1,20 +1,53 @@
 @use '../../components/themes/variables';
 
 .main {
-    background-color: lightskyblue;
+  background: variables.$basic-background-menu-background;
 }
+
+.button-position {
+  left: 12em;
+  position: relative;
+  width: 15em;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 20% auto;
+  gap: 13%;
+  justify-content: space-between;
+  grid-template-rows: 1fr;
+  width: 100vw;
+  height: auto;
+}
+
 .projects-summary {
-    margin-left: 5em;
-    margin-top: 2em;
-    background: variables.$basic-background-color;
-    color: variables.$main-font-color;
-    padding: 5px;
-    font-size: 24px;
-    width: 38vw;
-    z-index: 1000;
+  margin: 2em 0 0 2em;
+  color: variables.$main-font-color;
+  padding: 5px;
+  font-size: 12px;
+  grid-column-start: 1;
+  grid-column-end: 1;
 }
+
 .projects {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+  margin-top: 2em;
+  grid-column-start: 2;
+  grid-column-end: 2;
+  width: 100vw;
+}
+
+.embla__viewport {
+  margin: -6em 0 -2em 0;
+  overflow: hidden;
+  width: 100vw;
+}
+
+.embla__container {
+  display: flex;
+  touch-action: pan-y pinch-zoom;
+}
+
+.embla__slide {
+  flex: 0 0 100%;
+  min-width: 0;
 }

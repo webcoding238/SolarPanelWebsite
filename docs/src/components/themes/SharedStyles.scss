@@ -79,6 +79,10 @@
   cursor: pointer;
 }
 
+.align-center {
+  text-align: center;
+}
+
 .scroll-overflow {
   overflow-x: scroll;
 }
@@ -116,4 +120,8 @@
 
 .main-background-color {
   background: variables.$basic-background-color;
+}
+
+.main-menu-background-color {
+  background: variables.$basic-background-menu-background;
 }
